@@ -18,7 +18,7 @@ Contains some reports regarding the **Anomaly Detection** of time series like th
 
 Please follow the [documentation](http://community.jaspersoft.com/documentation) on Jaspersoft's website to know how to get started with the designer and how to fill the report with your data.
 
-![report-design](./assets/report-design.png)
+![report-design](https://github.com/nbbrd/jdemetra-reporting/wiki/assets/report-design.png)
 
 Once your design is created, you can generate your report with a code like the following one :
 
@@ -79,7 +79,7 @@ In this case, a custom datasource was chosen to fill the report. It uses a simpl
 
 Corresponding fields in the editor :
 
-![editor-fields](./assets/fields.png)
+![editor-fields](https://github.com/nbbrd/jdemetra-reporting/wiki/assets/fields.png)
 
 ###Usage example of a SVG chart in a report
 
@@ -120,4 +120,4 @@ We create a dataset for the `JTimeSeriesChart`. We select few rendering options 
 
 After generating the report and showing the viewer in Java code, you'll see your completed report :
 
-![report](./assets/report.png)
+![report](https://github.com/nbbrd/jdemetra-reporting/wiki/assets/report.png)
