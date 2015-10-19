@@ -21,7 +21,7 @@ Please follow the [documentation](http://community.jaspersoft.com/documentation)
 ![report-design](https://github.com/nbbrd/jdemetra-reporting/wiki/assets/report-design.png)
 
 Once your design is created, you can generate your report with a code like the following one :
-
+```java
     public boolean createReport(SaProcessing process) {
         if (!process.isEmpty()) {
             try {
@@ -38,9 +38,9 @@ Once your design is created, you can generate your report with a code like the f
             return false;
         }
     }
-
+```
 In this case, a custom datasource was chosen to fill the report. It uses a simple `SaProcessing` object. The custom datasource will make a mapping between the field names created in the report designer and the Java object (it implements a `JRDataSource`)
-
+```java
 	public class SaWarningsDataSource implements JRDataSource {
 	
 	    private final SaProcessing items;
@@ -76,7 +76,7 @@ In this case, a custom datasource was chosen to fill the report. It uses a simpl
 	
 	    // ... Omitted code ...
 	}
-
+```
 Corresponding fields in the editor :
 
 ![editor-fields](https://github.com/nbbrd/jdemetra-reporting/wiki/assets/fields.png)
@@ -93,7 +93,7 @@ where `$F{Svg}` is the name of the field of the given datasource
 
 ####Example :
 We create a dataset for the `JTimeSeriesChart`. We select few rendering options and we write the chart as a SVG xml structure :
-
+```java
     private String createSvg(Ts ts) {
         try {
             TsXYDatasets.Builder rslt = TsXYDatasets.builder();
@@ -117,7 +117,7 @@ We create a dataset for the `JTimeSeriesChart`. We select few rendering options 
         }
         return "";
     }
-
+```
 After generating the report and showing the viewer in Java code, you'll see your completed report :
 
 ![report](https://github.com/nbbrd/jdemetra-reporting/wiki/assets/report.png)
