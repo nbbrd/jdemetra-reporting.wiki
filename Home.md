@@ -6,7 +6,9 @@ This set of plugins provide advanced reports to JDemetra+. Reports can be design
 _Current version of the plugins needs the current development version of JDemetra+ (develop branch)_
 
 ###jasper-libs
-Contains all needed libraries used by Jasper to generate the reports, pdf, svg images, ... This plugin has to be installed in order to allow the other ones to work properly.
+Contains all needed libraries used by Jasper to generate the reports, pdf, svg images, ... This plugin has to be installed in order to allow the other ones to work properly. 
+
+*NB : Unused libraries were excluded from the pom to reduce the plugin size*
 
 ###reporting-sa
 Contains some reports regarding the **Seasonal Adjustment** processing.
