@@ -3,7 +3,7 @@
 This set of plugins provide advanced reports to JDemetra+. Reports can be designed with [Jaspersoft Studio](http://community.jaspersoft.com/project/jaspersoft-studio) standalone application or with the Netbeans plugin [iReport](http://plugins.netbeans.org/plugin/4425/ireport).
 
 ##Plugins structure
-_Current version of the plugins needs the version 2.1.0 (or later) of JDemetra+ (develop branch)_.
+_Current version of the plugins needs the version 2.1.0 (or later) of JDemetra+_
 
 ###jasper-libs
 Contains all needed libraries used by Jasper to generate the reports, pdf, svg images, ... This plugin has to be installed in order to allow the other ones to work properly. 
