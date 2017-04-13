@@ -1,22 +1,22 @@
-#Jasper Reports in JDemetra+
+# Jasper Reports in JDemetra+
 
 This set of plugins provide advanced reports to JDemetra+. Reports can be designed with [Jaspersoft Studio](http://community.jaspersoft.com/project/jaspersoft-studio) standalone application or with the Netbeans plugin [iReport](http://plugins.netbeans.org/plugin/4425/ireport).
 
-##Plugins structure
+## Plugins structure
 _Current version of the plugins needs the version 2.1.0 (or later) of JDemetra+_
 
-###jasper-libs
+### jasper-libs
 Contains all needed libraries used by Jasper to generate the reports, pdf, svg images, ... This plugin has to be installed in order to allow the other ones to work properly. 
 
 *NB : Unused libraries were excluded from the pom to reduce the plugin size*
 
-###reporting-sa
+### reporting-sa
 Contains some reports regarding the **Seasonal Adjustment** processing.
 
-###reporting-anomaly
+### reporting-anomaly
 Contains some reports regarding the **Anomaly Detection** of time series like the Check Last.
 
-##Creating and generating a report
+## Creating and generating a report
 
 Please follow the [documentation](http://community.jaspersoft.com/documentation) on Jaspersoft's website to know how to get started with the designer and how to fill the report with your data.
 
@@ -83,7 +83,7 @@ Corresponding fields in the editor :
 
 ![editor-fields](https://github.com/nbbrd/jdemetra-reporting/wiki/assets/fields.png)
 
-###Usage example of a SVG chart in a report
+### Usage example of a SVG chart in a report
 
 See `SvgReport.java` in the test package to get the code.
 
@@ -93,7 +93,7 @@ We don't provide an image object to the report but the SVG generated string and 
 
 where `$F{Svg}` is the name of the field of the given datasource
 
-####Example :
+#### Example :
 We create a dataset for the `JTimeSeriesChart`. We select few rendering options and we write the chart as a SVG xml structure :
 ```java
     private String createSvg(Ts ts) {
